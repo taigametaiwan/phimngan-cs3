@@ -55,6 +55,24 @@
   },
   {
     "iconUrl": "",
+    "fileHash": "sha256-f85afaa0109110725a3ade28d0b94210608d1ad868fd954e3eefe40b03447626",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/taigametaiwan/phimngan-cs3",
+    "fileSize": 47869,
+    "status": 1,
+    "authors": [],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 9,
+    "internalName": "LangLangSon",
+    "description": "Nguồn phim ngắn LangLangSon",
+    "url": "https://raw.githubusercontent.com/taigametaiwan/phimngan-cs3/main/addons/LangLangSon.cs3",
+    "name": "LangLangSon"
+  },
+  {
+    "iconUrl": "",
     "fileHash": "sha256-d6178e1f21ee67fb88b77c917d3ea5ef03ab5d04bf20d635df91d1cb3b0077f4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/taigametaiwan/phimngan-cs3",
@@ -106,6 +124,42 @@
     "description": "Nguồn phim ngắn Phim Ngắn HDC",
     "url": "https://raw.githubusercontent.com/taigametaiwan/phimngan-cs3/main/addons/PhimNganHDC.cs3",
     "name": "Phim Ngắn HDC"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/taigametaiwan/phimngan-cs3/main/icons/ReelShort.png",
+    "fileHash": "sha256-7e6625b9823773e3a0512de8b5018fd73116fb47f39d76eba738cf016aed09b7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/taigametaiwan/phimngan-cs3",
+    "fileSize": 115014,
+    "status": 1,
+    "authors": [],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 8,
+    "internalName": "ReelShort",
+    "description": "Nguồn phim ngắn ReelShort",
+    "url": "https://raw.githubusercontent.com/taigametaiwan/phimngan-cs3/main/addons/ReelShort.cs3",
+    "name": "ReelShort"
+  },
+  {
+    "iconUrl": "",
+    "fileHash": "sha256-377168dafeec366a254866777849e4956d4eee1c78eecf3c9464f1d125a6f916",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/taigametaiwan/phimngan-cs3",
+    "fileSize": 62346,
+    "status": 1,
+    "authors": [],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 3,
+    "internalName": "ShortTV",
+    "description": "Nguồn phim ngắn ShortTV",
+    "url": "https://raw.githubusercontent.com/taigametaiwan/phimngan-cs3/main/addons/ShortTV.cs3",
+    "name": "ShortTV"
   },
   {
     "iconUrl": "",
